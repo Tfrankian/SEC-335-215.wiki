@@ -1,0 +1,1 @@
+This lab gave me some trouble at the start with finding out how to get to an exploitable page and a possible login code for the "exam", then since I didnt know the password for admin I had to find another way. Once I moved on from that it was pretty smooth the rest of the way.
